@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment (if else)</title>
+</head>
+<body>
+    <h1>Metro-Ticket Counter</h1>
+    
+
+   
+
+    <script >
+let discount = '';
+let userName = prompt("What is your name?");
+let userAge = Number(prompt("What is your age?"));
+let gender = prompt("What is your gender?\n.Male \n.Female");
+
+// Male Section
+
+if (gender === 'Male' || gender === 'male') {
+    if (userAge <= 5 && userAge > 0) {
+        alert(`${userName}  are under ${userAge} years of age, you are allowed a free ride by the metro.`);
+        console.log(`${userName}  are under ${userAge} years of age, you are allowed a free ride by the metro.`);
+    }
+    else if (userAge > 5 && userAge <= 8) {
+        alert(`${userName} are ${userAge} years old, you get a 50% discount on your ticket from the metro.`);
+        console.log(`${userName} are ${userAge} years old, you get a 50% discount on your ticket from the metro.`);
+    }
+    else if (userAge >= 9 && userAge <= 65) {
+         alert(`${userName} are ${userAge} years old, you will have to buy a full ticket.`);
+        console.log(`${userName} are ${userAge} years old, you will have to buy a full ticket.`);
+    }
+    else if (userAge > 65) {
+         alert(`${userName} are ${userAge} old, the metro gives you a 30% discount on your ticket.`);
+        console.log(`${userName} are ${userAge} old, the metro gives you a 30% discount on your ticket.`);
+    }
+    else {
+        alert(`${userName} please enter your age.`);
+        console.log(`${userName} please enter your age.`);
+    }
+}
+
+// Female Section
+
+else if (gender === 'Female' || gender === 'female') {
+    if (userAge <= 5 && userAge > 0) {
+        alert(`${userName}  are under ${userAge} years of age, you are allowed a free ride by the metro.`);
+        console.log(`${userName}  are under ${userAge} years of age, you are allowed a free ride by the metro.`);
+    }
+     else if (userAge > 5 && userAge <= 8) {
+        alert(`${userName} are ${userAge} years old, you get a 50% discount on your ticket from the metro.`);
+        console.log(`${userName} are ${userAge} years old, you get a 50% discount on your ticket from the metro.`);
+    }
+    else if (userAge >= 9) {
+         alert(`${userName} are ${userAge} years old, you get a 50% discount on your ticket from the metro.`);
+        console.log(`${userName} are ${userAge} years old, you get a 50% discount on your ticket from the metro.`);
+    }
+    else {
+        alert(`${userName} please enter your age.`);
+        console.log(`${userName} please enter your age.`);
+    }
+}
+
+else{
+    alert(`${userName} please enter your gender.`);
+        console.log(`${userName} please enter your gender.`);
+}
+
+    </script>
+</body>
+</html>
